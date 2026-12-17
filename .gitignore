@@ -1,0 +1,11 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+instance/*.db
+.pytest_cache/
+**/instance/
+.env
+.vercel/
+.env*
+!.env.example
